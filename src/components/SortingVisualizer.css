@@ -1,0 +1,26 @@
+.visualizer {
+  text-align: center;
+  font-family: sans-serif;
+}
+
+.bar-container {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  height: 300px;
+  margin: 20px auto;
+  border: 1px solid #ddd;
+  background: white;
+  width: 80%;
+}
+
+.bar {
+  width: 20px;
+  margin: 0 2px;
+  background: steelblue;
+  transition: height 0.1s ease;
+}
+
+.controls {
+  margin-top: 15px;
+}
